@@ -1,6 +1,6 @@
 Welcome to the Bears-Team-3 wiki!
 
-1. [Intros](intros)
-2. [Goals and Expectations](goals)
-3. [Commitment and Availability](availability)
-4. [Project Ideas](project-ideas)
+1. [Intros](Introductions)
+2. [Goals and Expectations](Goals-and-Expectations)
+3. [Commitment and Availability](Commitment-and-Availability)
+4. [Project Ideas](Project-Ideas)
