@@ -1,4 +1,4 @@
-# Introductions
+* [Aryan](#aryan)
 
 ## Aryan
 Hello all! My name is Aryan. I am a front-end developer in New York. I am best at all things JavaScript with an emphasis on React and React Native.
