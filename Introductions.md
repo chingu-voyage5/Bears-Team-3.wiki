@@ -1,4 +1,5 @@
 * [Aryan](#aryan)
+* [Vered](#veredrec)
 
 ## Aryan
 Hello all! My name is Aryan. I am a front-end developer in New York. I am best at all things JavaScript with an emphasis on React and React Native.
@@ -6,7 +7,6 @@ Hello all! My name is Aryan. I am a front-end developer in New York. I am best a
 ### Projects / Current Work
 I currently work at an EdTech consultancy and am focused on the front-end. I am working on a couple of "Hello, World!" projects to help me understand Angular and Java Spring Boot.
 
-* [Vered](#veredrec)
 
 ## Vered
 Hey! My name is Vered. I am a UI/UX Designer and Developer in South Bend, IN. I love the combination of design and code, with JavaScript, jQuery, and CSS.
