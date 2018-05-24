@@ -1,4 +1,5 @@
 * [Aryan](#aryan)
+* [Laura](#laura)
 
 # Aryan
 I would like to work closely with project management, including defining and implementing an agile workflow. Additionally, if possible, I would like to gain more experience in the back-end and project structure/architecture.
