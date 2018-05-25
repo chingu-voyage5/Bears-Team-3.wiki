@@ -21,3 +21,6 @@ I would like to work closely with project management, including defining and imp
 # Vered
 * My main goal is to code every day or almost every day... 
 * I would like to work with `Sass` and to understand the ties between front end and back end better.
+
+# Team Goals
+* All of the above :) 
