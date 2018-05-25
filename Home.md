@@ -4,3 +4,6 @@ Welcome to the Bears-Team-3 wiki!
 2. [Goals and Expectations](Goals-and-Expectations)
 3. [Commitment and Availability](Commitment-and-Availability)
 4. [Project Ideas](Project-Ideas)
+
+# Project Management
+* [Bears Team 3 Scrum Board](https://waffle.io/chingu-voyage5/Bears-Team-3)
