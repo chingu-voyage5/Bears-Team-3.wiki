@@ -5,5 +5,5 @@ Welcome to the Bears-Team-3 wiki!
 3. [Commitment and Availability](Commitment-and-Availability)
 4. [Project Ideas](Project-Ideas)
 
-# Project Management
+# Team Resources
 * [Bears Team 3 Scrum Board](https://waffle.io/chingu-voyage5/Bears-Team-3)
