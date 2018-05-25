@@ -1,5 +1,6 @@
 * [Aryan](#aryan)
 * [Laura](#laura)
+* [Vered](#vered)
 
 # Aryan
 I would like to work closely with project management, including defining and implementing an agile workflow. Additionally, if possible, I would like to gain more experience in the back-end and project structure/architecture.
@@ -16,3 +17,7 @@ I would like to work closely with project management, including defining and imp
 
 # Team Goals
 * I couldn't have said it better than you, Aryan
+
+# Vered
+* My main goal is to code every day or almost every day... 
+* I would like to work with `Sass` and to understand the ties between front end and back end better.
