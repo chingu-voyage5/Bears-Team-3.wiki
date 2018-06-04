@@ -8,3 +8,4 @@ Welcome to the Bears-Team-3 wiki!
 
 # Team Resources
 * [Bears Team 3 Scrum Board](https://waffle.io/chingu-voyage5/Bears-Team-3)
+* [Supported Non-Profits](https://docs.google.com/spreadsheets/d/1OqcjZBCdnpqJGUQAjvfQREdFmABUdldZdjKRtKnjcW0/edit?usp=sharing)
