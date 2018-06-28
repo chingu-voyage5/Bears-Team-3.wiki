@@ -13,7 +13,7 @@ Of course. We suggest using [RVM](https://rvm.io/rvm/install) to manage your Rub
 ## Postgres Installation? Help!
 If you're using [Homebrew](https://brew.sh/) on Mac OS:
 1. `brew install postgres`
-2. `initdb `brew --prefix`/var/postgres/data -E utf8`
+2. `initdb brew --prefix /var/postgres/data -E utf8`
 3. `createdb`
 4. `psql -h localhost`
 5. `create role myapp with createdb login password 'password1';` (as seen in `database.yml`)
